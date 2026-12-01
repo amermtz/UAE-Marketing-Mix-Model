@@ -1,0 +1,7 @@
+channel,label,true_roi,est_roi_mean,hdi94_low,hdi94_high,true_in_hdi,abs_error_pct,ols_roi,true_decay,est_decay_mean,decay_hdi94_low,decay_hdi94_high,true_decay_in_hdi
+google_search,Google Search,2.807,1.8674,0.6602,3.1561,True,0.3347,1.9535,0.15,0.2394,0.0206,0.4793,True
+meta,Meta,1.9985,3.1634,1.3506,5.1988,True,0.5829,1.1144,0.35,0.5417,0.3331,0.7492,True
+tiktok,TikTok,1.5931,2.079,0.967,3.206,True,0.305,1.1591,0.3,0.4839,0.2181,0.7289,True
+snapchat,Snapchat,1.1997,1.2994,0.9106,1.7379,True,0.0831,0.598,0.25,0.5161,0.1884,0.841,True
+influencers,Influencers,1.7236,1.5677,1.16,2.0062,True,0.0905,1.0567,0.5,0.3607,0.1988,0.5245,True
+outdoor_radio,Outdoor/Radio,0.8785,0.7683,0.2555,1.2855,True,0.1254,0.7719,0.7,0.3605,0.0495,0.6813,False

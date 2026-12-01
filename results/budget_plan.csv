@@ -1,0 +1,7 @@
+channel,label,current_spend_aed,optimal_spend_aed,change_pct,oracle_change_pct
+google_search,Google Search,6261986.0,6189958.0,-0.0115,0.3
+meta,Meta,4550429.0,5915558.0,0.3,0.2773
+tiktok,TikTok,3078942.0,4002625.0,0.3,-0.3
+snapchat,Snapchat,1806903.0,1264832.0,-0.3,-0.3
+influencers,Influencers,2660544.0,1862381.0,-0.3,-0.3
+outdoor_radio,Outdoor/Radio,2921832.0,2045282.0,-0.3,-0.3

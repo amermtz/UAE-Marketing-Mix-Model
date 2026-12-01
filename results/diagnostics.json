@@ -1,0 +1,12 @@
+{
+  "r_hat_max": 1.0020807940465468,
+  "ess_bulk_min": 2937.5825169066998,
+  "ess_tail_min": 2523.187910463026,
+  "divergences": 0,
+  "n_parameters": 34,
+  "n_draws_total": 6000,
+  "pass_r_hat": true,
+  "pass_ess": true,
+  "pass_divergences": true,
+  "all_pass": true
+}

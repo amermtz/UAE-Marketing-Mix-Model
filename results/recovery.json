@@ -1,0 +1,9 @@
+{
+  "channels_true_roi_in_94_hdi": 6,
+  "n_channels": 6,
+  "channels_true_decay_in_94_hdi": 6,
+  "mean_abs_roi_error_pct_mmm": 0.2703629594877081,
+  "max_abs_roi_error_pct_mmm": 0.5599483359433999,
+  "mean_abs_roi_error_pct_ols": 0.33811364880814865,
+  "max_abs_roi_error_pct_ols": 0.501552312071101
+}

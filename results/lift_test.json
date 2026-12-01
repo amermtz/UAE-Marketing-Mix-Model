@@ -1,0 +1,36 @@
+{
+  "channel": "snapchat",
+  "label": "Snapchat",
+  "true_roi": 1.1997,
+  "before": {
+    "mean": 1.4072,
+    "hdi94": [
+      0.159,
+      2.597
+    ],
+    "width": 2.438
+  },
+  "after": {
+    "mean": 1.2994446431274427,
+    "hdi94": [
+      0.9106066734326733,
+      1.7378859226504704
+    ],
+    "width": 0.827279249217797
+  },
+  "interval_width_reduction": 0.6606729904767035,
+  "true_in_hdi_after": true,
+  "channels_true_roi_in_94_hdi_after": 6,
+  "diagnostics_calibrated": {
+    "r_hat_max": 1.0020942817040028,
+    "ess_bulk_min": 2511.0833409092425,
+    "ess_tail_min": 2070.8358344083395,
+    "divergences": 0,
+    "n_parameters": 34,
+    "n_draws_total": 6000,
+    "pass_r_hat": true,
+    "pass_ess": true,
+    "pass_divergences": true,
+    "all_pass": true
+  }
+}

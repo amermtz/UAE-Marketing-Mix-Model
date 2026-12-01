@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    3025,
+    4025,
+    5025,
+    6025,
+    7025
+  ],
+  "holdout_accuracy_mean": 0.9590602816020356,
+  "holdout_accuracy_min": 0.941461305081335,
+  "roi_in_hdi_total": "30 of 30",
+  "roi_in_hdi_min_per_seed": 6,
+  "all_diagnostics_pass": false
+}

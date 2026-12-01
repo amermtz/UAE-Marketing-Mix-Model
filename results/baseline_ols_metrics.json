@@ -1,0 +1,10 @@
+{
+  "holdout_weeks": 13,
+  "holdout_mape": 0.06574290444556266,
+  "holdout_accuracy": 0.9342570955544374,
+  "train_r2": 0.7600864585749275,
+  "mean_abs_roi_error_pct": 0.3381195339121885,
+  "max_abs_roi_error_pct": 0.5015863263291038,
+  "worst_channel": "Snapchat",
+  "true_roi_in_ols_95ci": 4
+}

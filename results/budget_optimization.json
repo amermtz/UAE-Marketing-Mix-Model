@@ -1,0 +1,31 @@
+{
+  "posterior_used": "posterior_params_calibrated.npz",
+  "window_weeks": 52,
+  "bound": 0.3,
+  "total_spend_aed": 21280636.0,
+  "total_spend_after_aed": 21280636.0001698,
+  "sales_in_window_aed": 150462285.0,
+  "expected_gain_aed": 1904090.70647491,
+  "expected_gain_hdi94_aed": [
+    190164.33025547862,
+    3589448.136866398
+  ],
+  "expected_gain_pct_of_sales": 0.012654936793462296,
+  "expected_gain_pct_hdi94": [
+    0.0012638670897193846,
+    0.023856132032465133
+  ],
+  "prob_gain_positive": 0.987,
+  "true_gain_aed": 882174.1359875873,
+  "true_gain_pct_of_sales": 0.005863091445059387,
+  "oracle_gain_pct_of_sales": 0.011336327228032453,
+  "share_of_oracle_gain_captured": 0.517194972156515,
+  "multipliers": {
+    "google_search": 0.9885,
+    "meta": 1.3,
+    "tiktok": 1.3,
+    "snapchat": 0.7,
+    "influencers": 0.7,
+    "outdoor_radio": 0.7
+  }
+}

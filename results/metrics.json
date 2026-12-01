@@ -1,0 +1,9 @@
+{
+  "holdout_weeks": 13,
+  "holdout_mape": 0.0592857004942361,
+  "holdout_accuracy": 0.9407142995057639,
+  "holdout_interval_coverage_94": 0.9230769230769231,
+  "train_mape": 0.03857897100875401,
+  "train_r2": 0.8216532414943358,
+  "train_interval_coverage_94": 0.9790209790209791
+}

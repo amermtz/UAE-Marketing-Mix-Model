@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+results/*.nc
+results/_seed_tmp.npz
+.streamlit/secrets.toml
+.DS_Store
